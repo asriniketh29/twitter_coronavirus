@@ -1,6 +1,6 @@
 # Coronavirus Hashtags on Twitter in 2020
 
-I used a MapReduce-style pipeline in Python to count how coronavirus hashtags
+I used a MapReduce procedure in Python to count how coronavirus hashtags
 were used in every geotagged tweet from 2020
 
 **How it works**
