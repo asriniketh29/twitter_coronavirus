@@ -1,7 +1,7 @@
 # Coronavirus Hashtags on Twitter in 2020
 
 I used a MapReduce-style pipeline in Python to count how coronavirus hashtags
-were used in every geotagged tweet from 2020 (366 daily files).
+were used in every geotagged tweet from 2020
 
 **How it works**
 - `src/map.py` counts hashtags per language and country for one day. `run_maps.sh` runs all 366 days in parallel with `nohup` and `&`.
