@@ -28,6 +28,5 @@ were used in every geotagged tweet from 2020
 
 ## Findings
 
-#coronavirus was mostly English and from the US. The Korean hashtag was almost
-all Korean tweets from South Korea. #coronavirus and #covid19 peaked in
-mid-March 2020, while #flu and #sick stayed flat all year.
+Coronavirus was mostly English and from the US. The Korean hashtag was almost all Korean tweets from South Korea. 
+Coronavirus and #covid19 peaked in mid-March 2020, while #flu and #sick stayed flat all year.
