@@ -5,7 +5,7 @@ were used in every geotagged tweet from 2020
 
 **How it works**
 - `src/map.py` counts hashtags per language and country for one day. 
--`run_maps.sh` loops through all the files in the dataset in parallel with `nohup` and `&`.
+- `run_maps.sh` loops through all the files in the dataset in parallel with `nohup` and `&`.
 - `src/reduce.py` adds the daily counts into yearly totals.
 - `src/visualize.py` makes the bar graphs.
 - `src/alternative_reduce.py` makes the line plot over time.
